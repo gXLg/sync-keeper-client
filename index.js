@@ -115,7 +115,7 @@ async function main(input, cmd, args) {
     return true;
   }
 
-  const infos = fs.readdirSync(path.join(folder, "worlds")).filter(f => f.endsWith(".world.gzip"));
+  const infos = fs.existsSync(path.join(folder, "worlds")) ? fs.readdirSync(path.join(folder, "worlds")).filter(f => f.endsWith(".world.gzip")) : [];
   for (const n of infos) {
     const i = n.split(".")[0];
     const info = parseCustomJson(fs.readFileSync(path.join(folder, "worldinfos", `${i}.worldinfo`), "utf8"));
