@@ -216,7 +216,9 @@ async function main(input, cmd, args) {
   }
   async function syncLoop() {
     if (stop) return;
-    await sync(selected.uuid, selected.index);
+    try {
+      await sync(selected.uuid, selected.index);
+    } catch {}
     scheduleSyncLoop();
   }
   function stopSyncLoop() {
