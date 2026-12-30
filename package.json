@@ -14,7 +14,7 @@
     "node-relaunch": "^1.0.3"
   },
   "devDependencies": {
-    "@yao-pkg/pkg": "^6.26.0"
+    "@yao-pkg/pkg": "^6.27.0"
   },
   "allowScripts": {
     "esbuild@0.28.2": true
